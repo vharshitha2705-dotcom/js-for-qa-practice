@@ -4,6 +4,8 @@ A 7-day hands-on JavaScript practice journey focused on strengthening JavaScript
 
 This repository contains coding exercises, Jest unit tests, and reusable QA utilities. The goal is to practise consistently, write clean and maintainable code, and track daily progress.
 
+The repository also demonstrates consistent daily coding practice, version control, and test-driven validation using Jest.
+
 ## Technologies & Tools
 
 - JavaScript (ES6+)
@@ -88,8 +90,10 @@ npm run test:watch
 - Generate random email addresses for test data.
 
 **Testing:** Jest unit tests for JavaScript functions.
+- Jest Test Suites: 7
+- Test Status: All tests passed
 
-**Status:** In Progress
+**Status:** Completed
 
 ### Day 2 – Arrays
 Coming soon.
